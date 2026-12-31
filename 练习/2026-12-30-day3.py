@@ -25,7 +25,9 @@ for i in range(1, 6):                      # 1,2,3,4,5（含头不含尾）
     print(f"  {i} 的平方是 {i ** 2}")
 
 # 【练习位 1】把 range(1, 6) 改成 range(1, 11)，看输出变成几行
-print()
+print("把range(1,6) 改成range(1,11)")
+for i in range(1,11):
+    print(f"{i}的平方是{i**2}")
 
 
 # ============ 关 2：break / continue ============
@@ -39,7 +41,14 @@ for _, 行 in df.iterrows():
     print(f"  接近上限 {行['工况编号']}（{行['利用率']:.1%}）→ 需审批")
 
 # 【练习位 2】把 break 改成 continue，看脚本会输出几条
-print()
+print("把break改成continue")
+for _, 行 in df.iterrows():
+    if 行["利用率"]< 0.9:
+        continue
+    if 行["利用率"]>1.0:
+        print(f"  发现超载 {行['工况编号']}（{行['利用率']:.1%}）→ 立刻停止排查")
+        continue
+    print(f"  接近上限 {行['工况编号']}（{行['利用率']:.1%}）→ 需审批")
 
 
 # ============ 关 3：for 的 else（知道即可，但很好用）============
