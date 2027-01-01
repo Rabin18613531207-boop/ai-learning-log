@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 print ("hello！")            #""内是字符串
 print ('I am from','未来的你')             #可以用“，”连接字符串，输出一个空格
 print ('未来你将会开启一段新的人生')                    
@@ -24,4 +25,6 @@ print (r'我\n是\nRabin')          #r''直接把引号里的转义符失效
 ##数据一般都是通过把文本转化为可以让计算机编译的Unicode，然后编译为UTF-8作为存储的数据###
 print ('钙片儿'.encode('utf-8'))                                  #字符串 → 字节（UTF-8）：点号取方法，不是直接接括号
 print (b'\xe9\x92\x99\xe7\x89\x87\xe5\x84\xbf'.decode('utf-8'))    #字节 → 字符串：decode 又变回文字
-print (len('钙片儿'))
+print (len('钙片儿'))                                               #数字符数
+print (len(b'\xe9\x92\x99\xe7\x89\x87\xe5\x84\xbf'))               #“钙片儿”的Utf-8编码的字节数为9
+print ("钙片儿在%s游戏中，陨命%d次，boos初见杀概率为%.2f" % ('影之刃零',83,0.9))
