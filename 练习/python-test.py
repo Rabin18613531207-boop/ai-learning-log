@@ -28,3 +28,51 @@ print (b'\xe9\x92\x99\xe7\x89\x87\xe5\x84\xbf'.decode('utf-8'))    #字节 → �
 print (len('钙片儿'))                                               #数字符数
 print (len(b'\xe9\x92\x99\xe7\x89\x87\xe5\x84\xbf'))               #“钙片儿”的Utf-8编码的字节数为9
 print ("钙片儿在%s游戏中，陨命%d次，boos初见杀概率为%.2f" % ('影之刃零',83,0.9))
+print ("钙片儿在{0}游戏中，殒命{1}次，boss初见杀概率为{2:.2f}".format('影之刃零',83,0.9))
+##列表list
+soulslikegames=['只狼','艾尔登法环','仁王2','黑神话','影之刃零']
+print (soulslikegames)                                                  #通关的魂游集合
+len (soulslikegames)                                                    #数一下个数
+print (soulslikegames[0])                                               #第一个魂游
+print (soulslikegames[4])                                               #最后一个魂游
+print (soulslikegames[-1])                                              #最后一个魂游的另一种写法
+soulslikegames.append('仁王3')                                          #增加一个元素
+print (soulslikegames[5])                                               #输出新的元素
+soulslikegames.insert(6,'鸣潮')                                         #新增一个元素
+print (soulslikegames)
+soulslikegames.pop(2)                                                   #删除指定元素
+print (soulslikegames)
+
+#########
+height = 1.75
+weight = 80.5
+
+bmi = weight/(height**height)
+
+if bmi<=18.5:
+    print ('过轻')
+elif bmi>18.5 and bmi<=25:
+    print ('正常')
+elif bmi>25 and bmi<= 28:
+    print ('过重')
+elif bmi>28 and bmi<=32:
+    print ('肥胖')
+else :
+   print ('严重肥胖') 
+
+##################################################
+games = ['绝区零']
+match games:
+    case ['绝区零']:
+        print('依旧果冻人，依旧物理引擎') 
+    case ['绝区零', game1, *game]:
+        print('绝区零糕手' +','+ game1 + ', ' + ', '.join(game))
+    case ['绝区零', '鸣潮', '碧蓝航线']:
+        print('超级老涩批')
+    case _:
+        print('成分有点复杂.')
+
+######################################################
+老婆=['守岸人','爱弥斯','千咲']
+for x in 老婆:
+    print ("我想留在%s身边，从过去一同迈向明天！"%(x))
